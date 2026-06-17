@@ -1,0 +1,13 @@
+<html>
+<head><title>list tag</head></title>
+<body bg color="black">
+
+<h1><u>Types of nation in Sri lanka</h1></u>
+<ul>
+<li>Sinhala</li>
+<li>Tamil</li>
+<li>Burgher</li>
+
+</ul>
+</body>
+</html>
